@@ -1,0 +1,50 @@
+version: "1.0"
+name: fmc-harness-ci
+displayName: FMC Harness - 双语文档检查
+triggers:
+  trigger: auto
+  push:
+    branches:
+      precise:
+        - master
+stages:
+  - name: verify
+    displayName: 验证
+    strategy: naturally
+    trigger: auto
+    steps:
+      - step: build@python
+        name: check_harness
+        displayName: 双语文档检查
+        pythonVersion: "3.9"
+        commands:
+          - |-
+            python -X utf8 -c 'from pathlib import Path
+            from urllib.parse import urlsplit,unquote
+            import re
+            for f in ["README.md","README.en.md","LICENSE.md","LICENSE.en.md"]:
+                assert Path(f).is_file(), f
+            files=list(Path(".").rglob("*.md"))
+            for f in files:
+                text=f.read_text(encoding="utf-8")
+                assert text.strip(), f
+                assert not re.search(r"^<<<<<<< |^>>>>>>> ",text,re.M), f
+                for ref in re.findall(r"\]\(([^)\s]+)\)",text):
+                    u=urlsplit(ref.strip("<>"))
+                    if u.path and not (u.scheme or u.netloc):
+                        target=unquote(u.path)
+                        assert (Path(target[1:]) if target.startswith("/") else f.parent/target).exists(), (f,ref)
+            print("Markdown and local links OK:",len(files))
+            def chapters(folder):
+                return sorted(p.name for p in Path(folder).glob("[0-9][0-9]-*.md"))
+            zh=chapters(".")
+            en=chapters("en")
+            assert [x[:2] for x in zh]==[x[:2] for x in en]==[f"{i:02d}" for i in range(1,12)] and len(zh)>=11, (zh,en)
+            assert all(p.name.isascii() for p in Path("en").rglob("*.md")), "English filenames must be ASCII"
+            print("Bilingual chapters OK:",len(zh))'
+        strategy:
+          retry: "0"
+          resource:
+            cpu: "2"
+            memory: "4"
+notify: []
