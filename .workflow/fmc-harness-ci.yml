@@ -39,7 +39,7 @@ stages:
                 return sorted(p.name for p in Path(folder).glob("[0-9][0-9]-*.md"))
             zh=chapters(".")
             en=chapters("en")
-            assert [x[:2] for x in zh]==[x[:2] for x in en]==[f"{i:02d}" for i in range(1,12)] and len(zh)>=11, (zh,en)
+            assert [x[:2] for x in zh]==[x[:2] for x in en]==[f"{i:02d}" for i in range(1,13)] and len(zh)>=12, (zh,en)
             assert all(p.name.isascii() for p in Path("en").rglob("*.md")), "English filenames must be ASCII"
             print("Bilingual chapters OK:",len(zh))'
         strategy:

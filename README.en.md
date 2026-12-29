@@ -17,6 +17,7 @@ FMC Harness is Flower Moon Club’s handbook for screenings, events, and deliver
 - [09 Post-screening discussion](en/09-post-screening-discussion.md)
 - [10 Publicity](en/10-publicity.md)
 - [11 Settlement](en/11-settlement.md)
+- [12 Working together](en/12-working-together.md)
 
 ## Appendix
 

@@ -40,3 +40,24 @@ We used simultaneous interpretation in the Doubao mobile app at the event. FMC B
 ## Closing the discussion
 
 Keep meeting notes with the discussion points and follow-up tasks. Do not turn a statement into publicity material without consent. Thank the audience and say goodbye at the end.
+
+## Chairing
+
+> **PROPOSAL | Chairing:** Take turns chairing. The chair's job is to let everyone finish, not to decide for them.
+
+- Arrive ten minutes early and arrange the seats in a circle, sitting where you can see everyone.
+- Open by asking each person to introduce themselves in one sentence, and state the subject and the finishing time.
+- People who want to speak raise a hand; the chair notes the order and starts with those who have not spoken and those whose hand only got halfway up.
+- If someone goes off the subject, note it under "other business" and finish the item in hand.
+- If two people are arguing, ask everyone to speak in turn, one sentence each.
+- If someone is insulting, stop it at once and say that is not how we speak here.
+- If discussion goes in circles, name it and ask whether to keep going, decide now, or take it up next time; vote first on whether to continue.
+- The chair may speak as well, but last, and does not comment on others' contributions.
+- When something is agreed, read the decision back; once someone confirms it, write it down. If a vote is needed, write the question down and read it aloud first.
+
+A few lines to say as they are:
+
+- "We are not looking for the single answer today; first, let us hear a shot from someone who has not spoken."
+- "I will note that and come back to it; who else saw something different?"
+- "Let us go round, one sentence each."
+- "Let me read back what we agreed: ... anything to change?"

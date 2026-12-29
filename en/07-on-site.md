@@ -19,3 +19,7 @@ Enter the auditorium about five minutes before the screening for a short opening
 Once the screening begins, the organizer need not, and should not, remain in the auditorium throughout. First ask staff to check the monitoring system and screening status, while checking group messages and on-site needs. If there is a post-screening discussion, set up the equipment, chairs, discussion materials, and drinking water at this time.
 
 If someone leaves during the film and cannot immediately find the toilet or needs another service, give directions promptly. You can also coordinate with the staff in advance and ask them to assist.
+
+## First-time helpers
+
+> **PROPOSAL | Welcome:** When a new helper arrives, introduce them to the people on duty, then give them one fixed place and one fixed job (entrance guidance, handing out materials, watching the clock, keeping a doorway), and say who to hand it back to. One task the first time, so they can see the moment it is done.
