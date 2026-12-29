@@ -8,4 +8,6 @@ Recruitment messages should contain only the confirmed film, screening direction
 
 > **PROPOSAL | Information boundary:** Use the interest group to collect interest and send later confirmations. Do not treat discussion in the group as consent to register, pay, or publish personal information.
 
-> **PROPOSAL | One-to-one invitation:** A group notice makes people aware; a personal invitation brings them. For anyone who has said they might come, send one message with the time, place, and a specific job. If they cannot come, ask why once and ask again next time.
+> **FACT-LOCAL | Method from the source draft:** Flower Moon's recruitment is mainly a WeChat broadcast: the same message is sent separately to each person on the list. People reply when they are interested and free, and usually only a small share do so. The broadcast is the main channel and is not replaced by another method.
+
+> **PROPOSAL | After a reply:** Confirm time, place, and what to prepare with each person who replies, one at a time; remind each person who has said yes once more before the event.

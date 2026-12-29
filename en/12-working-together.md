@@ -1,17 +1,18 @@
 # Working together
 
-The first eleven chapters follow one screening from start to finish. What lets the next one happen is what remains between events: decisions, a shared division of work, and new people. This chapter covers how we work together: inviting people, holding a meeting, sharing the work, and keeping the accounts.
+The first eleven chapters follow one screening from start to finish. What lets the next one happen is what remains between events: decisions, a shared division of work, and new people. This chapter covers how we work together: following up with people who reply, holding a meeting, sharing the work, and keeping the accounts.
 
 > **PROPOSAL | Reusable practice:** These steps come from organizing experience used within and beyond Flower Moon; they are not a fixed rule. For any particular event, follow the arrangements and records made at the time.
 
 ## Inviting people
 
-A notice, a poster, or a repost makes people aware. A personal invitation is what brings them.
+Audience recruitment follows Chapter 03 and relies on a WeChat broadcast: the same message goes to everyone on the list, and those who are interested and free reply. A typical event has twenty or thirty people. This section covers what happens after a reply, and how to ask people to help run the event.
 
-- For anyone who has said they might come, send one specific message: the time, the place, one thing to finish, and how long it will take. For example: "Saturday, 3 to 5 pm, we'll check the materials together, then eat." "Come and help if you can" rarely gets an answer.
+- With each person who replies, confirm one at a time: time, place, how much to pay, what to bring. Note those who cannot come and message them again next time. Remind each person who has said yes once more before the event; any change of time or place must go to them individually.
+- Ask helpers personally: send one specific message — time, place, one thing to finish, and roughly how long it takes. For example: "Saturday, 3 to 5 pm, we'll check the materials together, then eat." "Come and help if you can" rarely gets an answer.
 - If they cannot come, ask why once, note it, and ask again next time. Usually it is the timing, not the willingness.
 - Give a first-time helper one person to welcome them: introduce them to the others, and give them one small task they can finish on the spot (handing out materials, checking a list, watching a stretch of film, taking a few photos), then say who to hand it back to. One task the first time.
-- Keep five to ten people who come back a second and third time before talking about growing. A long list matters less than being able to call on someone each time.
+- Keep five to ten helpers who come back a second and third time before talking about growing. A long list matters less than being able to call on someone each time.
 - People contribute in different ways: some research and explain; some design, lay out, or edit; some come and watch the flow. Give work by interest and teach as you go, so next time one more person can do it.
 - Before everyone leaves, ask "Coming next time? Could you bring someone?" That is worth more than ten group notices.
 
