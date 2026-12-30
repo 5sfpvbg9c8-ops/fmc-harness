@@ -7,7 +7,6 @@
 - [ ] Record the film title, original title, year, language, runtime, and version (theatrical version / extended version / restored version)
 - [ ] Check the source materials: existing copies, whether they can be obtained before the screening, format (DCP / Blu-ray / file), aspect ratio, frame rate, and audio track; for multi-film screenings, add them up film by film, verify the total volume and the remaining hard drive space in the auditorium, and put anything exceeding that space on hold first
 - [ ] Check subtitles: whether ready-made translations or official subtitles are available
-- [ ] Confirm copyright and screening permission, with the scope specified down to individual screenings
 - [ ] Check whether the cinema can handle these specifications: 2K / 4K, frame rate, audio channels, and remaining hard drive space
 - [ ] Calculate runtime and on-site logistics: total runtime for consecutive screenings plus changeovers and breaks; whether materials, meals, and merchandise can be handed out and produced in time during changeovers
 - [ ] Compare with similar screenings: how much tickets cost, which auditorium they are in, and how many tickets were sold for screenings with the same number of films, same total runtime, and same auditorium type; the ticket sales and auditorium capacity of the previous similar film program are the reference for the next crowdfunding threshold
