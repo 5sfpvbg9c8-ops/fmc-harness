@@ -7,7 +7,7 @@
 - [ ] Confirm the original language and edition; if a Chinese translation already exists, do not translate it again
 - [ ] Extract the source text from EPUB / DOCX: preserve chapters and paragraphs, and remove platform watermarks and export markers
 - [ ] First create a glossary of proper nouns (people's names, film titles, organizations), then translate
-- [ ] Use Claude (best quality) or a local model (free, see next section) for the translation; retain the copyright page and author and translator credits
+- [ ] Use Claude (best quality) or a local model (free, see next section) for the translation
 - [ ] Lay out a bilingual edition: source paragraph + translated paragraph; check fonts before generating EPUB / PDF
 - [ ] Book cards on the site: Chinese pages use the Chinese or bilingual edition, foreign-language pages use the original edition, and links should clearly state the edition
 - [ ] After uploading to R2 or attaching as an attachment, read back the hash and size
