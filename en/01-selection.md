@@ -1,41 +1,35 @@
-# Selection
+# Film Selection
 
-## Source copy
+> Section group: Film Selection and Translation
 
-> **FACT-LOCAL | Method from the source draft:** In the Flower Moon workflow, film selection comes first.
+## Checklist
 
-Select the film and check whether a usable copy already exists or can be obtained before the screening. Record at least the title, version, language, running time, subtitle status, and acquisition status. If any item is missing, mark it as pending rather than treating a possible source as a screening-ready copy.
+- [ ] Record the film title, original title, year, language, runtime, and version (theatrical version / extended version / restored version)
+- [ ] Check the source materials: existing copies, whether they can be obtained before the screening, format (DCP / Blu-ray / file), aspect ratio, frame rate, and audio track; for multi-film screenings, add them up film by film, verify the total volume and the remaining hard drive space in the auditorium, and put anything exceeding that space on hold first
+- [ ] Check subtitles: whether ready-made translations or official subtitles are available
+- [ ] Confirm copyright and screening permission, with the scope specified down to individual screenings
+- [ ] Check whether the cinema can handle these specifications: 2K / 4K, frame rate, audio channels, and remaining hard drive space
+- [ ] Calculate runtime and on-site logistics: total runtime for consecutive screenings plus changeovers and breaks; whether materials, meals, and merchandise can be handed out and produced in time during changeovers
+- [ ] Compare with similar screenings: how much tickets cost, which auditorium they are in, and how many tickets were sold for screenings with the same number of films, same total runtime, and same auditorium type; the ticket sales and auditorium capacity of the previous similar film program are the reference for the next crowdfunding threshold
+- [ ] Schedule series screenings to build on the previous event's momentum, leaving an interval between the two screenings; for holiday dates, first calculate the cinema's quote and on-site foot traffic
+- [ ] Only discuss the cinema, ticketing, and promotion after the film selection is finalized; do not announce anything unconfirmed externally
+- [ ] Record candidate films, screenings, and attendance figures for reference for the next event
 
-Only after the selection and source check should the process move to cinema negotiation, audience recruitment, and registration. Do not promise an unconfirmed copy or screening to the audience.
+## Flower Moon Notes
 
-## Selection criteria
+- Source materials come first: for multi-film screenings, add up the total copy volume, storage, and media film by film; put anything exceeding the auditorium's remaining hard drive space on hold first.
+- For consecutive screenings, calculate two sets of figures: total runtime plus changeovers and breaks; whether materials, meals, and merchandise can be handed out and produced in time during changeovers.
+- Use comparable-scale screenings as reference: ticket price, auditorium type, and actual attendance; the ticket sales and auditorium capacity of the previous similar film program are the basis for the next crowdfunding threshold.
 
-> **PROPOSAL | Reusable practice:** This order of judgement is distilled from past selection discussions; it does not record the dates, places, or figures of any one event. Go through it each time, and set aside a title that fails a step.
+## Practice
 
-1. **Copy and size:** besides title, version, language, running time, subtitles, and acquisition status, check whether the copy's storage size, format, and medium fit within the venue's equipment. For a multi-film marathon, add up every part; if the total exceeds the margin, or cannot be shown except across two days, put it on hold.
-2. **Running time and the room:** for a marathon, count the total running time, plus changeovers, breaks, admission, and departure. Ask whether the audience can sit through it, and whether materials, food, and merchandise can be made and handed out at the changeover. A programme that fails on time or logistics comes after, however popular.
-3. **Comparable events:** look at events of the same size (number of films, total length, marathon, hall type): what they charged, which hall, how many came, and whether they later raised the price or changed halls. This is a reference for estimating this event's price, hall, and scale, not a price list to copy; the previous comparable event's actual sales and hall size are also the baseline for the next crowdfunding threshold.
-4. **Audience and market:** ask first whether anyone will buy a ticket, then whether you like the film. Follow a series while the previous event is still warm; if the gap is too long, audiences tire and lose the sense of novelty. A famous title does not guarantee sales, and an obscure programme cannot carry an event; reason from comparable events in the city and elsewhere, not from personal wishes.
-5. **Date and price:** around public holidays, venues quote higher and dates are harder to book. Count that season's cost and crowds before fixing a date; do not force a date that is clearly more expensive.
-6. **Art and purpose:** personal preference comes last. Choose films local audiences cannot otherwise see and that are worth their money and time; a screening is an organizing act, not a private gathering.
+Someone in the group has already asked when the seven Harry Potter films will be shown. The source materials and cinema are both undecided. What should be done first?
 
-## Selection checklist
+- First open pre-registration to see how many people will come
+- First confirm the total copy volume (about 4T), the cinema's hard drive space, and screening specifications, then discuss scheduling and promotion
+- First design posters and merchandise to build up the atmosphere
 
-| Item | Record |
-| --- | --- |
-| Title / version |  |
-| Running time (single / marathon total, with changeovers) |  |
-| Language, subtitles, soundtrack |  |
-| Copy size / medium / format |  |
-| Comparable events (price / hall / attendance / date) |  |
-| Merchandise possible and handout time |  |
-| Expected attendance / price / crowdfunding threshold |  |
-| Decision (do / reserve / hold) |  |
-
-## Public discussion
-
-> **FACT-OFFICIAL | Public source:** I recorded this selection episode myself. The link is below.
-
-[Xiaoyuzhou · Selection](<https://www.xiaoyuzhoufm.com/episode/6b20e8c8ee39310e2efdbafe>)
-
-> **PROPOSAL | Reusable check:** Treat public selection material as a lead and a discussion entry point. Before a screening, verify the source and the cinema conditions separately.
+**Answer**: First confirm the total copy volume (about 4T), the cinema's hard drive space, and screening specifications, then discuss scheduling and promotion
+- First open pre-registration to see how many people will come — attendance is not the first hurdle; if the source materials and cinema conditions cannot be met, the more registrations there are, the more backtracking there will be.
+- First confirm the total copy volume (about 4T), the cinema's hard drive space, and screening specifications, then discuss scheduling and promotion — Correct. Film selection first establishes source materials and playability: first clarify the copy volume and cinema conditions for the seven-film consecutive screening, then discuss screening times, ticket prices, and promotion.
+- First design posters and merchandise to build up the atmosphere — Materials come after the source materials and screening times are confirmed; doing it in the wrong order will mean rework.
