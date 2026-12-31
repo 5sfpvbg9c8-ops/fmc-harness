@@ -9,7 +9,7 @@
 - [ ] While reading, mark questions or disagreements; first pick one point, each say which shot comes to mind, then discuss item by item
 - [ ] The host keeps focus on the current topic; listens before responding; makes one point clear at a time; slows down and leaves pauses for the interpreter
 - [ ] Wrap up remarks at appropriate points; be clear and forceful, without rushing or relying on volume
-- [ ] If there are international audience members, arrange simultaneous interpretation in advance; obtain the speaker's consent before enabling it, and test it once in both Chinese and English
+- [ ] If some listeners are not comfortable with the main language of the room, arrange simultaneous interpretation in advance (see "On-site Simultaneous Interpretation"); obtain the speaker's consent before enabling it
 - [ ] Keep meeting notes, recording viewpoints and to-dos; do not use remarks made without consent for publicity
 - [ ] Thank the audience and say goodbye after the event
 
